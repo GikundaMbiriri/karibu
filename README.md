@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Karibu Website
+
+Next.js landing page for **Karibu** — a Kenya travel, culture, and experiences brand.
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Next.js 16 (App Router)
+- TypeScript
+- Tailwind CSS v4
+- `next/image` with Unsplash photography
 
-## Learn More
+## Deploy on Netlify
 
-To learn more about Next.js, take a look at the following resources:
+Netlify auto-detects Next.js and applies the OpenNext adapter (SSR, image CDN, caching).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Push this repo to GitHub/GitLab/Bitbucket
+2. In Netlify: **Add new site → Import an existing project**
+3. Confirm build settings (already in `netlify.toml`):
+   - **Build command:** `npm run build`
+   - **Publish directory:** `.next`
+   - **Node version:** `22`
+4. Deploy
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Local Netlify preview (optional):
 
-## Deploy on Vercel
+```bash
+npm install -g netlify-cli
+netlify dev
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Structure
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `src/components/` — Header, Hero, Footer, and section components
+- `src/lib/images.ts` — curated image URLs
+- Magenta (`#B00058`) and teal (`#008CBA`) brand colours in `globals.css`
+- `netlify.toml` — Netlify build configuration
