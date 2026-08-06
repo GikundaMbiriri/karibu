@@ -2,6 +2,8 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Intro from "@/components/Intro";
 import CommunityCulture from "@/components/CommunityCulture";
+import MaraDawa from "@/components/MaraDawa";
+import PassportGuides from "@/components/PassportGuides";
 import FeatureSplit from "@/components/FeatureSplit";
 import DestinationNews from "@/components/DestinationNews";
 import GalleryRow from "@/components/GalleryRow";
@@ -25,14 +27,8 @@ export default function Home() {
         <Hero />
         <Intro />
         <CommunityCulture />
-        <FeatureSplit
-          image={images.dining}
-          alt="Fresh Kenyan cuisine"
-          title="Dining"
-          body="From nyama choma joints to fine coastal seafood, taste the flavours that define Kenya's tables — markets, kitchens, and everything in between."
-          imageSide="left"
-          tone="teal"
-        />
+        <MaraDawa />
+        <PassportGuides />
         <DestinationNews />
         <GalleryRow />
         <DualPromo />

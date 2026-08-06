@@ -1,12 +1,11 @@
 import Image from "next/image";
-import { images } from "@/lib/images";
 
 export default function Hero() {
   return (
-    <section className="relative h-[52vh] min-h-[320px] w-full overflow-hidden sm:h-[62vh] sm:min-h-[420px]">
+    <section className="relative h-[64vh] min-h-[400px] w-full overflow-hidden sm:h-[74vh] sm:min-h-[520px]">
       <Image
-        src={images.hero}
-        alt="Acacia tree on the Kenyan savannah at sunset"
+        src="/k1.jpg"
+        alt="Karibu Kenya"
         fill
         priority
         className="object-cover"

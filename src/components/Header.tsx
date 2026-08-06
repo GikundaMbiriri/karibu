@@ -1,76 +1,162 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 
+const utilityLinks = [
+  { href: "#", label: "AFCON 2027™" },
+  { href: "#", label: "Meeting Incentives" },
+  { href: "#", label: "Store" },
+  { href: "#", label: "Blog" },
+  { href: "#", label: "Travel Trade" },
+  { href: "#", label: "Press" },
+  { href: "#", label: "Advertise" },
+  { href: "#", label: "Accessibility" },
+];
+
 const navLinks = [
+  { href: "#experiences", label: "Things to Do" },
+  { href: "#news", label: "Events" },
+  { href: "#", label: "Food & Drink" },
+  { href: "#destinations", label: "Explore" },
+  { href: "#", label: "Nightlife" },
+  { href: "#", label: "Sports" },
+  { href: "#", label: "Plan" },
+  { href: "#", label: "Meet" },
+  { href: "#", label: "Hotel Offers" },
   { href: "#destinations", label: "Destinations" },
-  { href: "#experiences", label: "Experiences" },
-  { href: "#about", label: "About" },
-  { href: "#news", label: "News" },
 ];
 
 export default function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-black/5 bg-white">
-      <div className="mx-auto flex h-14 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link
-          href="/"
-          className="text-xl font-extrabold tracking-tight text-magenta transition-opacity hover:opacity-80"
+    <header className="sticky top-0 z-50">
+      {/* Top utility bar */}
+      <div className="bg-magenta">
+        <nav
+          aria-label="Utility"
+          className="mx-auto flex max-w-[1400px] items-center justify-center gap-x-5 overflow-x-auto px-4 py-2 sm:gap-x-6 lg:gap-x-8"
         >
-          Karibu
-        </Link>
-
-        <nav className="hidden items-center gap-8 md:flex">
-          {navLinks.map((link) => (
+          {utilityLinks.map((link) => (
             <Link
-              key={link.href}
+              key={link.label}
               href={link.href}
-              className="text-sm font-medium text-ink/80 transition-colors hover:text-magenta"
+              className="shrink-0 text-[10px] font-medium uppercase tracking-[0.08em] text-white transition-opacity hover:opacity-80 sm:text-[11px]"
             >
               {link.label}
             </Link>
           ))}
-          <button
-            type="button"
-            aria-label="Search"
-            className="text-ink/70 transition-colors hover:text-magenta"
-          >
-            <SearchIcon />
-          </button>
         </nav>
-
-        <button
-          type="button"
-          className="md:hidden"
-          aria-label="Toggle menu"
-          onClick={() => setOpen((v) => !v)}
-        >
-          <span className="block h-0.5 w-5 bg-ink" />
-          <span className="mt-1.5 block h-0.5 w-5 bg-ink" />
-          <span className="mt-1.5 block h-0.5 w-5 bg-ink" />
-        </button>
       </div>
 
-      {open && (
-        <nav className="border-t border-black/5 bg-white px-4 py-4 md:hidden">
-          <ul className="flex flex-col gap-3">
+      {/* Main navigation bar */}
+      <div className="border-b border-black/5 bg-white">
+        <div className="mx-auto flex h-[72px] max-w-[1400px] items-center gap-4 px-4 sm:px-6 lg:gap-6 lg:px-8">
+          <Link
+            href="/"
+            className="relative shrink-0 transition-opacity hover:opacity-90"
+            onClick={() => setOpen(false)}
+          >
+            <Image
+              src="/logos/coloured.svg"
+              alt="Karibu"
+              width={152}
+              height={56}
+              priority
+              unoptimized
+              className="h-11 w-auto sm:h-12"
+            />
+          </Link>
+
+          <nav
+            aria-label="Primary"
+            className="hidden min-w-0 flex-1 items-center justify-start gap-x-3 overflow-x-auto xl:flex xl:gap-x-4 2xl:gap-x-5"
+          >
             {navLinks.map((link) => (
-              <li key={link.href}>
-                <Link
-                  href={link.href}
-                  className="block text-sm font-medium text-ink"
-                  onClick={() => setOpen(false)}
-                >
-                  {link.label}
-                </Link>
-              </li>
+              <Link
+                key={link.label}
+                href={link.href}
+                className="shrink-0 text-[11px] font-bold uppercase tracking-[0.04em] text-magenta transition-opacity hover:opacity-70 2xl:text-xs"
+              >
+                {link.label}
+              </Link>
             ))}
-          </ul>
-        </nav>
-      )}
+          </nav>
+
+          <div className="ml-auto flex shrink-0 items-center gap-3 sm:gap-4">
+            <button
+              type="button"
+              aria-label="Search"
+              className="text-teal transition-opacity hover:opacity-70"
+            >
+              <SearchIcon />
+            </button>
+
+            <span className="hidden h-6 w-px bg-black/15 sm:block" aria-hidden />
+
+            <button
+              type="button"
+              aria-label={open ? "Close menu" : "Open menu"}
+              aria-expanded={open}
+              className="flex flex-col justify-center gap-[5px] text-magenta"
+              onClick={() => setOpen((v) => !v)}
+            >
+              <span
+                className={`block h-[2px] w-6 bg-current transition-transform ${
+                  open ? "translate-y-[7px] rotate-45" : ""
+                }`}
+              />
+              <span
+                className={`block h-[2px] w-6 bg-current transition-opacity ${
+                  open ? "opacity-0" : ""
+                }`}
+              />
+              <span
+                className={`block h-[2px] w-6 bg-current transition-transform ${
+                  open ? "-translate-y-[7px] -rotate-45" : ""
+                }`}
+              />
+            </button>
+          </div>
+        </div>
+
+        {/* Expandable menu (used on smaller screens + as overflow for all nav items) */}
+        {open && (
+          <nav
+            aria-label="Menu"
+            className="max-h-[70vh] overflow-y-auto border-t border-black/5 bg-white px-4 py-5 sm:px-6 lg:px-8"
+          >
+            <ul className="mx-auto grid max-w-[1400px] gap-1 sm:grid-cols-2 lg:grid-cols-3 xl:hidden">
+              {navLinks.map((link) => (
+                <li key={link.label}>
+                  <Link
+                    href={link.href}
+                    className="block px-2 py-2.5 text-sm font-bold uppercase tracking-wide text-magenta transition-colors hover:bg-magenta/5"
+                    onClick={() => setOpen(false)}
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <ul className="mx-auto mt-4 grid max-w-[1400px] gap-1 border-t border-black/5 pt-4 sm:grid-cols-2 lg:grid-cols-4 xl:mt-0 xl:border-t-0 xl:pt-0">
+              {utilityLinks.map((link) => (
+                <li key={`menu-${link.label}`}>
+                  <Link
+                    href={link.href}
+                    className="block px-2 py-2 text-xs font-medium uppercase tracking-wide text-muted transition-colors hover:text-magenta"
+                    onClick={() => setOpen(false)}
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
+      </div>
     </header>
   );
 }
@@ -78,8 +164,8 @@ export default function Header() {
 function SearchIcon() {
   return (
     <svg
-      width="18"
-      height="18"
+      width="22"
+      height="22"
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"
