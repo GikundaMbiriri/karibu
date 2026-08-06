@@ -1,47 +1,65 @@
 import Image from "next/image";
-import { images } from "@/lib/images";
+import Link from "next/link";
 
-const events = [
+const cards = [
   {
-    image: images.art1,
-    meta: "15 Mar · Exhibition",
-    body: "Contemporary Kenyan painters reinterpret the landscape through colour and memory at the Nairobi gallery district.",
+    title: "Best Rooftop Bars in Nairobi",
+    body: "Skyline views, signature pours, and nights that stretch past midnight — find your perch above the city.",
   },
   {
-    image: images.art2,
-    meta: "22 Mar · Open Studio",
-    body: "Meet ceramicists and textile artists in their workshops during a weekend of open studios across the city.",
+    title: "Where to Dance Till Dawn",
+    body: "From intimate clubs to open-air stages, Kenya's nightlife keeps the energy high long after dark.",
   },
   {
-    image: images.art3,
-    meta: "5 Apr · Performance",
-    body: "Music, spoken word, and dance collide in an evening celebrating East African creative collaboration.",
+    title: "Bold Looks, Bolder Nights",
+    body: "Dress the part and own the room — style tips for nights out across Nairobi and the coast.",
+  },
+  {
+    title: "Street Food After Dark",
+    body: "Late-night bites that hit different — follow the aromas to Kenya's best after-hours tables.",
+  },
+  {
+    title: "Weekend Escape Playbook",
+    body: "Short breaks with big attitude — beaches, lodges, and city stays for your boldest self.",
   },
 ];
 
 export default function CultureEvents() {
   return (
-    <section className="bg-white px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
-      <div className="mx-auto max-w-7xl">
-        <h2 className="mb-8 text-center text-2xl font-extrabold uppercase tracking-wide text-ink sm:mb-10 sm:text-3xl">
-          Culture & Art Events
+    <section className="bg-white pt-10 sm:pt-12 lg:pt-14">
+      <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8">
+        <h2 className="mb-10 text-xl font-extrabold uppercase tracking-wide text-teal-light sm:mb-12 sm:text-2xl lg:mb-14 lg:text-3xl">
+          Be Your Boldest Self
         </h2>
-        <div className="grid gap-8 md:grid-cols-3">
-          {events.map((event) => (
-            <article key={event.meta}>
-              <div className="relative mb-4 aspect-[16/10] overflow-hidden">
+      </div>
+
+      {/* Magenta band; images overlap into white above */}
+      <div className="relative mt-8 bg-magenta pb-10 pt-0 sm:mt-10 sm:pb-12 lg:pb-14">
+        <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-6 px-4 sm:grid-cols-2 sm:gap-5 sm:px-6 md:grid-cols-3 lg:grid-cols-5 lg:gap-4 lg:px-8">
+          {cards.map((card) => (
+            <article key={card.title} className="flex flex-col">
+              <div className="relative -mt-8 mb-4 aspect-square overflow-hidden sm:-mt-10">
                 <Image
-                  src={event.image}
+                  src="/K28.jpg"
                   alt=""
                   fill
                   className="object-cover"
-                  sizes="(max-width: 768px) 100vw, 33vw"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw"
                 />
               </div>
-              <p className="mb-2 text-xs font-bold uppercase tracking-widest text-teal">
-                {event.meta}
+              <h3 className="mb-3 text-sm font-extrabold uppercase leading-snug tracking-wide text-white sm:text-[15px]">
+                {card.title}
+              </h3>
+              <p className="mb-4 flex-1 text-xs leading-relaxed text-white/90">
+                {card.body}
               </p>
-              <p className="text-sm leading-relaxed text-muted">{event.body}</p>
+              <Link
+                href="#"
+                className="inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-widest text-white transition-opacity hover:opacity-80 sm:text-xs"
+              >
+                Read More
+                <span aria-hidden>▸</span>
+              </Link>
             </article>
           ))}
         </div>

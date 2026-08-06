@@ -1,45 +1,50 @@
 import Image from "next/image";
 import Link from "next/link";
-import { images } from "@/lib/images";
 
-const places = [
-  { image: images.place1, title: "Nairobi", location: "Capital City" },
-  { image: images.place2, title: "Amboseli", location: "National Park" },
-  { image: images.place3, title: "Diani", location: "South Coast" },
-  { image: images.place4, title: "Maasai Mara", location: "Conservancy" },
-  { image: images.place5, title: "Tsavo", location: "National Park" },
+const events = [
+  {
+    image: "/K21.jpg",
+    title: "Annual Events",
+    cta: "Save the Date",
+  },
+  {
+    image: "/K22.jpg",
+    title: "Free Events",
+    cta: "Save the Date",
+  },
 ];
 
 export default function PopularPlaces() {
   return (
-    <section id="destinations" className="bg-white px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
-      <div className="mx-auto max-w-7xl">
-        <h2 className="mb-8 text-center text-2xl font-extrabold uppercase tracking-wide text-ink sm:text-3xl">
-          Popular Places
-        </h2>
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-5 md:gap-4">
-          {places.map((place) => (
-            <Link
-              key={place.title}
-              href="#"
-              className="group overflow-hidden bg-white transition-opacity hover:opacity-95"
+    <section id="destinations" className="bg-white pt-10 sm:pt-12 lg:pt-14">
+      {/* Magenta band; images overlap up into the white area */}
+      <div className="relative mt-10 bg-magenta pb-12 pt-0 sm:mt-12 sm:pb-14 lg:mt-14 lg:pb-16">
+        <div className="mx-auto flex max-w-[1400px] flex-col items-stretch justify-center gap-8 px-8 sm:flex-row sm:gap-10 sm:px-12 lg:gap-16 lg:px-20 xl:px-28">
+          {events.map((event) => (
+            <article
+              key={event.title}
+              className="mx-auto w-full max-w-[480px] flex-1 sm:mx-0"
             >
-              <div className="relative aspect-[3/4] overflow-hidden">
+              <div className="relative -mt-10 mb-5 aspect-[16/10] overflow-hidden sm:-mt-12 sm:mb-6 lg:-mt-14">
                 <Image
-                  src={place.image}
-                  alt={place.title}
+                  src={event.image}
+                  alt=""
                   fill
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 640px) 50vw, 20vw"
+                  className="object-cover"
+                  sizes="(max-width: 640px) 100vw, 40vw"
                 />
               </div>
-              <div className="border-b-4 border-magenta bg-white px-3 py-3">
-                <h3 className="text-sm font-bold uppercase tracking-wide text-ink">
-                  {place.title}
-                </h3>
-                <p className="text-xs text-muted">{place.location}</p>
-              </div>
-            </Link>
+              <h2 className="mb-2 text-xl font-extrabold uppercase tracking-wide text-white sm:text-2xl">
+                {event.title}
+              </h2>
+              <Link
+                href="#"
+                className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-white transition-opacity hover:opacity-80 sm:text-sm"
+              >
+                {event.cta}
+                <span aria-hidden>▶</span>
+              </Link>
+            </article>
           ))}
         </div>
       </div>

@@ -5,6 +5,7 @@
   --karibu-magenta-dark: #8c0046;
   --karibu-teal: #008cba;
   --karibu-teal-dark: #006d91;
+  --karibu-teal-deep: #0e6d73;
   --karibu-teal-light: #4db8d9;
   --karibu-ink: #1a1a1a;
   --karibu-muted: #5c5c5c;
@@ -19,6 +20,7 @@
   --color-magenta-dark: var(--karibu-magenta-dark);
   --color-teal: var(--karibu-teal);
   --color-teal-dark: var(--karibu-teal-dark);
+  --color-teal-deep: var(--karibu-teal-deep);
   --color-teal-light: var(--karibu-teal-light);
   --color-ink: var(--karibu-ink);
   --color-muted: var(--karibu-muted);

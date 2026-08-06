@@ -4,10 +4,10 @@ import Intro from "@/components/Intro";
 import CommunityCulture from "@/components/CommunityCulture";
 import MaraDawa from "@/components/MaraDawa";
 import PassportGuides from "@/components/PassportGuides";
-import FeatureSplit from "@/components/FeatureSplit";
 import DestinationNews from "@/components/DestinationNews";
 import GalleryRow from "@/components/GalleryRow";
 import DualPromo from "@/components/DualPromo";
+import SponsoredPartners from "@/components/SponsoredPartners";
 import PopularPlaces from "@/components/PopularPlaces";
 import StorySection from "@/components/StorySection";
 import CultureEvents from "@/components/CultureEvents";
@@ -17,7 +17,6 @@ import AlternatingStrips from "@/components/AlternatingStrips";
 import WhatsOn from "@/components/WhatsOn";
 import SocialGrid from "@/components/SocialGrid";
 import Footer from "@/components/Footer";
-import { images } from "@/lib/images";
 
 export default function Home() {
   return (
@@ -32,14 +31,7 @@ export default function Home() {
         <DestinationNews />
         <GalleryRow />
         <DualPromo />
-        <FeatureSplit
-          image={images.food2}
-          alt="Taste of Kenya dishes"
-          title="Taste of Kenya"
-          body="Street snacks, farm-to-table feasts, and recipes passed through generations. A culinary map of the country in every bite."
-          imageSide="right"
-          tone="teal"
-        />
+        <SponsoredPartners />
         <PopularPlaces />
         <StorySection />
         <CultureEvents />
