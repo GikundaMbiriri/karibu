@@ -2,15 +2,15 @@ import Image from "next/image";
 import Link from "next/link";
 
 const exploreLinks = [
-  "Things to Do",
-  "Events",
-  "Food & Drink",
-  "Explore",
-  "Nightlife",
-  "Sports",
-  "Plan",
-  "Meet",
-  "Hotel Offers",
+  { href: "#", label: "Things to Do" },
+  { href: "/events", label: "Events" },
+  { href: "#", label: "Food & Drink" },
+  { href: "#", label: "Explore" },
+  { href: "#", label: "Nightlife" },
+  { href: "#", label: "Sports" },
+  { href: "#", label: "Plan" },
+  { href: "#", label: "Meet" },
+  { href: "#", label: "Hotel Offers" },
 ];
 
 const companyLinks = [
@@ -114,12 +114,12 @@ export default function Footer() {
         <nav aria-label="Explore" className="lg:col-span-3">
           <ul className="space-y-2">
             {exploreLinks.map((link) => (
-              <li key={link}>
+              <li key={link.label}>
                 <Link
-                  href="#"
+                  href={link.href}
                   className="text-xs font-bold uppercase tracking-wide text-white transition-opacity hover:opacity-70 sm:text-sm"
                 >
-                  {link}
+                  {link.label}
                 </Link>
               </li>
             ))}

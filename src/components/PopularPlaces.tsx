@@ -38,7 +38,7 @@ export default function PopularPlaces() {
                 {event.title}
               </h2>
               <Link
-                href="#"
+                href="/events"
                 className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-white transition-opacity hover:opacity-80 sm:text-sm"
               >
                 {event.cta}

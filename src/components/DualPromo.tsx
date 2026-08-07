@@ -68,7 +68,7 @@ export default function DualPromo() {
                 {card.body}
               </p>
               <Link
-                href="#"
+                href={card.cta === "Explore the Events" ? "/events" : "#"}
                 className="inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-widest text-white transition-opacity hover:opacity-80 sm:text-xs"
               >
                 {card.cta}
