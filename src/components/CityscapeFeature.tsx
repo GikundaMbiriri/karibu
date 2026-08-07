@@ -1,34 +1,42 @@
 import Image from "next/image";
 import Link from "next/link";
-import { images } from "@/lib/images";
 
 export default function CityscapeFeature() {
   return (
-    <section className="relative px-4 py-6 sm:px-6 lg:px-8">
-      <div className="relative mx-auto max-w-7xl overflow-hidden">
-        <div className="relative aspect-[21/9] min-h-[240px]">
+    <section className="bg-white px-4 py-10 sm:px-6 sm:py-12 lg:px-8 lg:py-14">
+      <div className="mx-auto max-w-[1400px]">
+        <h2 className="mb-6 text-xl font-extrabold uppercase tracking-wide text-teal-light sm:mb-8 sm:text-2xl lg:mb-10 lg:text-3xl">
+          Gear Up for Glory
+        </h2>
+
+        <div className="relative aspect-[21/9] min-h-[280px] w-full overflow-hidden sm:min-h-[340px] lg:min-h-[400px]">
           <Image
-            src={images.nairobiNight}
-            alt="City skyline at sunset"
+            src="/K29.jpg"
+            alt="Karibu swag shop models"
             fill
-            className="object-cover"
+            className="object-cover object-center"
             sizes="100vw"
           />
-          <div className="absolute inset-0 bg-black/20" />
-          <div className="absolute left-4 top-1/2 max-w-sm -translate-y-1/2 bg-magenta p-6 text-white sm:left-8 sm:p-8 md:left-12">
-            <h2 className="mb-3 text-xl font-extrabold uppercase tracking-wide sm:text-2xl">
-              After Dark
-            </h2>
-            <p className="mb-4 text-sm leading-relaxed text-white/90">
-              Rooftops, live jazz, and neon streets — Kenya&apos;s cities come
-              alive when the sun goes down.
-            </p>
-            <Link
-              href="#"
-              className="text-xs font-bold uppercase tracking-widest underline underline-offset-4"
-            >
-              Night Guide
-            </Link>
+
+          <div className="absolute inset-0 flex items-center justify-end p-4 sm:p-6 lg:p-8 xl:p-10">
+            <div className="w-full max-w-[260px] bg-teal p-5 text-white sm:max-w-[300px] sm:p-6 lg:max-w-[340px] lg:p-8">
+              <h3 className="mb-4 text-lg font-extrabold uppercase leading-tight tracking-wide sm:text-xl lg:text-2xl">
+                Karibu Swag Shop Is Here!
+              </h3>
+              <p className="mb-6 text-xs leading-relaxed text-white/95 sm:mb-8 sm:text-sm">
+                Your gateway to hand-selected merch that lets you show your
+                pride out loud. From iconic jerseys to limited-edition
+                collaborations with local artists, you&apos;ll be looking sharp,
+                feeling bold, and confidently embodying the spirit of AFRICA.
+              </p>
+              <Link
+                href="#"
+                className="inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-widest transition-opacity hover:opacity-80 sm:text-xs"
+              >
+                Shop Now
+                <span aria-hidden>▶</span>
+              </Link>
+            </div>
           </div>
         </div>
       </div>

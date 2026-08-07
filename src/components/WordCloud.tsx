@@ -1,37 +1,58 @@
-const tags = [
-  { label: "Nairobi", size: "text-4xl sm:text-6xl", color: "text-teal" },
-  { label: "Mombasa", size: "text-3xl sm:text-5xl", color: "text-teal-dark" },
-  { label: "Lamu", size: "text-2xl sm:text-4xl", color: "text-teal-light" },
-  { label: "Kisumu", size: "text-xl sm:text-3xl", color: "text-teal" },
-  { label: "Nakuru", size: "text-2xl sm:text-4xl", color: "text-teal-dark" },
-  { label: "Malindi", size: "text-lg sm:text-2xl", color: "text-teal-light" },
-  { label: "Watamu", size: "text-xl sm:text-3xl", color: "text-teal" },
-  { label: "Naivasha", size: "text-lg sm:text-2xl", color: "text-teal-dark" },
-  { label: "Eldoret", size: "text-base sm:text-xl", color: "text-teal-light" },
-  { label: "Tsavo", size: "text-2xl sm:text-4xl", color: "text-teal" },
-  { label: "Amboseli", size: "text-xl sm:text-3xl", color: "text-teal-dark" },
-  { label: "Diani", size: "text-3xl sm:text-5xl", color: "text-teal-light" },
-  { label: "Maasai Mara", size: "text-2xl sm:text-4xl", color: "text-teal" },
-  { label: "Kilifi", size: "text-lg sm:text-2xl", color: "text-teal-dark" },
-  { label: "Nyeri", size: "text-base sm:text-xl", color: "text-teal-light" },
+import Image from "next/image";
+import Link from "next/link";
+
+const galleries = [
+  {
+    title: "Circle Art Gallery",
+    body: "Experience art like never before at Circle Art Gallery Lavington. We craft immersive, experiential exhibitions that fuse high-end lifestyle with boundary-pushing art, showcasing the work of global...",
+    cta: "Push the Boundaries of Art",
+  },
+  {
+    title: "Ardhi Gallery",
+    body: "Bridging the physical and digital art worlds, Ardhi Gallery Nairobi serves as a global contemporary art platform. It acts as an exclusive gateway for private collectors looking to discover and invest in a curated...",
+    cta: "Representing What Matters",
+  },
+  {
+    title: "Sanaa Gallery Two Rivers",
+    body: "Located within Two Rivers Mall, Sanaa Gallery Nairobi is a premier commercial retail art space dedicated to authentic and accessible African painting. The gallery curates an inspiring selection of works by both...",
+    cta: "Immerse Yourself",
+  },
 ];
 
 export default function WordCloud() {
   return (
-    <section className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
-      <div className="mx-auto max-w-5xl">
-        <h2 className="mb-10 text-center text-sm font-bold uppercase tracking-[0.2em] text-muted">
-          Explore Destinations
+    <section className="bg-white px-6 py-12 sm:px-10 sm:py-14 lg:px-16 lg:py-16 xl:px-24">
+      <div className="mx-auto max-w-[1100px]">
+        <h2 className="mb-8 text-xl font-extrabold uppercase tracking-wide text-gallery-heading sm:mb-10 sm:text-2xl lg:mb-12 lg:text-3xl">
+          Featured Galleries of the Month
         </h2>
-        <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-3 text-center sm:gap-x-8 sm:gap-y-4">
-          {tags.map((tag) => (
-            <a
-              key={tag.label}
-              href="#destinations"
-              className={`font-extrabold uppercase tracking-tight transition-opacity hover:opacity-70 ${tag.size} ${tag.color}`}
-            >
-              {tag.label}
-            </a>
+
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 sm:gap-8 lg:grid-cols-3 lg:gap-10">
+          {galleries.map((gallery) => (
+            <article key={gallery.title} className="mx-auto flex w-full max-w-[300px] flex-col sm:mx-0 sm:max-w-none">
+              <div className="relative mb-4 aspect-[16/10] overflow-hidden">
+                <Image
+                  src="/K22.jpg"
+                  alt=""
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 40vw, 280px"
+                />
+              </div>
+              <h3 className="mb-3 text-sm font-extrabold uppercase tracking-wide text-sky sm:text-base">
+                {gallery.title}
+              </h3>
+              <p className="mb-5 flex-1 text-sm leading-relaxed text-sky">
+                {gallery.body}
+              </p>
+              <Link
+                href="#"
+                className="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-widest text-sky transition-opacity hover:opacity-70"
+              >
+                {gallery.cta}
+                <span aria-hidden>▶</span>
+              </Link>
+            </article>
           ))}
         </div>
       </div>

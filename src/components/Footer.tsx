@@ -1,89 +1,173 @@
+import Image from "next/image";
 import Link from "next/link";
 
-const columns = [
-  {
-    title: "Company",
-    links: ["About Us", "Our Story", "Careers", "Press"],
-  },
-  {
-    title: "Explore",
-    links: ["Destinations", "Experiences", "Dining", "Events"],
-  },
-  {
-    title: "Magazine",
-    links: ["Latest Stories", "Culture", "Travel Tips", "Guides"],
-  },
-  {
-    title: "Legal",
-    links: ["Privacy Policy", "Terms of Use", "Cookies", "Contact"],
-  },
+const exploreLinks = [
+  "Things to Do",
+  "Events",
+  "Food & Drink",
+  "Explore",
+  "Nightlife",
+  "Sports",
+  "Plan",
+  "Meet",
+  "Hotel Offers",
+];
+
+const companyLinks = [
+  "About Us",
+  "Careers",
+  "Official Visitors Guide",
+  "Accessibility",
+  "Sustainability",
+  "Cultural Experiences",
+  "Press",
+  "Blog",
+  "Contact Us",
+];
+
+const socials = [
+  "Facebook",
+  "X",
+  "Instagram",
+  "YouTube",
+  "Pinterest",
+  "TikTok",
+  "Threads",
 ];
 
 export default function Footer() {
   return (
-    <footer className="bg-magenta text-white">
-      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
-        <div className="flex flex-col gap-8 border-b border-white/20 pb-10 lg:flex-row lg:items-end lg:justify-between">
-          <Link href="/" className="text-4xl font-extrabold tracking-tight sm:text-5xl">
-            Karibu
-          </Link>
+    <footer className="bg-[#b90046] text-white">
+      <div className="bg-[#d12d48]">
+        <div className="mx-auto flex max-w-[1400px] flex-col items-stretch justify-between gap-4 px-4 py-4 sm:flex-row sm:items-center sm:px-6 lg:px-8">
+          <p className="text-sm font-extrabold uppercase tracking-wide sm:text-base">
+            Get Our Newsletter
+          </p>
           <form
-            className="flex w-full max-w-md overflow-hidden rounded-sm bg-white"
             action="#"
+            className="flex w-full max-w-xl overflow-hidden rounded-sm bg-white sm:max-w-md lg:max-w-lg"
           >
             <input
-              type="search"
-              placeholder="Search destinations..."
-              className="min-w-0 flex-1 px-4 py-3 text-sm text-ink outline-none placeholder:text-muted"
-              aria-label="Search"
+              type="email"
+              placeholder="Enter your email"
+              aria-label="Email address"
+              className="min-w-0 flex-1 px-4 py-2.5 text-sm text-ink outline-none placeholder:text-[#7eb8d4]"
             />
             <button
               type="submit"
-              className="bg-magenta-dark px-5 text-sm font-semibold uppercase tracking-wide text-white transition-colors hover:bg-ink"
+              className="inline-flex shrink-0 items-center gap-2 bg-[#00aee6] px-5 py-2.5 text-xs font-bold uppercase tracking-widest text-white transition-opacity hover:opacity-90"
             >
-              Go
+              Sign Up
+              <span aria-hidden>▶</span>
             </button>
           </form>
         </div>
+      </div>
 
-        <div className="grid grid-cols-2 gap-8 py-10 sm:grid-cols-4">
-          {columns.map((col) => (
-            <div key={col.title}>
-              <h3 className="mb-4 text-xs font-bold uppercase tracking-widest text-white/70">
-                {col.title}
-              </h3>
-              <ul className="space-y-2">
-                {col.links.map((link) => (
-                  <li key={link}>
-                    <Link
-                      href="#"
-                      className="text-sm text-white/90 transition-opacity hover:opacity-70"
-                    >
-                      {link}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-
-        <div className="flex flex-col items-start justify-between gap-6 border-t border-white/20 pt-8 sm:flex-row sm:items-center">
-          <div className="flex gap-4">
-            {["Facebook", "Instagram", "X", "YouTube"].map((name) => (
+      {/* Main columns */}
+      <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-10 px-4 py-10 sm:grid-cols-2 sm:px-6 lg:grid-cols-12 lg:gap-8 lg:px-8 lg:py-12">
+        <div className="lg:col-span-3">
+          <Link href="/" className="inline-block">
+            <Image
+              src="/logos/white.svg"
+              alt="Karibu"
+              width={160}
+              height={60}
+              unoptimized
+              className="h-12 w-auto sm:h-14"
+            />
+          </Link>
+          <div className="mt-5 flex flex-wrap gap-0 overflow-hidden rounded-sm bg-[#00aee6]">
+            {socials.map((name) => (
               <Link
                 key={name}
                 href="#"
                 aria-label={name}
-                className="flex h-9 w-9 items-center justify-center rounded-full border border-white/40 text-xs font-bold transition-colors hover:bg-white hover:text-magenta"
+                className="flex h-9 w-9 items-center justify-center text-[10px] font-bold text-white transition-colors hover:bg-[#0099cc]"
               >
-                {name[0]}
+                {name === "Facebook"
+                  ? "f"
+                  : name === "X"
+                    ? "𝕏"
+                    : name === "Instagram"
+                      ? "ig"
+                      : name === "YouTube"
+                        ? "yt"
+                        : name === "Pinterest"
+                          ? "p"
+                          : name === "TikTok"
+                            ? "tk"
+                            : "th"}
               </Link>
             ))}
           </div>
-          <p className="text-sm text-white/70">
-            © {new Date().getFullYear()} Karibu. All rights reserved.
-          </p>
+        </div>
+
+        <div className="text-sm leading-relaxed text-white/95 lg:col-span-3">
+          <p>CMG Proximity Offices</p>
+          <p>General Mathenge Drive</p>
+          <p>Westlands</p>
+          <p>Nairobi, Kenya</p>
+          <p className="mt-2">(254) 114-776 383</p>
+        </div>
+
+        <nav aria-label="Explore" className="lg:col-span-3">
+          <ul className="space-y-2">
+            {exploreLinks.map((link) => (
+              <li key={link}>
+                <Link
+                  href="#"
+                  className="text-xs font-bold uppercase tracking-wide text-white transition-opacity hover:opacity-70 sm:text-sm"
+                >
+                  {link}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <nav aria-label="Company" className="lg:col-span-3">
+          <ul className="space-y-2">
+            {companyLinks.map((link) => (
+              <li key={link}>
+                <Link
+                  href="#"
+                  className="text-xs font-bold uppercase tracking-wide text-white transition-opacity hover:opacity-70 sm:text-sm"
+                >
+                  {link}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+
+      {/* Bottom legal + sponsors */}
+      <div className="border-t border-white/15">
+        <div className="mx-auto flex max-w-[1400px] flex-col gap-8 px-4 py-8 sm:px-6 lg:flex-row lg:items-end lg:justify-between lg:px-8">
+          <div className="text-xs text-white/90 sm:text-sm">
+            <p>© 2026 Karibu™ Online. All Rights Reserved</p>
+            <p className="mt-1">
+              <Link href="#" className="hover:opacity-70">
+                Privacy Policy
+              </Link>
+              {" | "}
+              <Link href="#" className="hover:opacity-70">
+                Terms of Use
+              </Link>
+            </p>
+          </div>
+
+          <div className="lg:text-right">
+            <p className="mb-3 text-xs text-white/80">
+              Thank you to our corporate sponsors
+            </p>
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-bold uppercase tracking-wide text-white sm:gap-x-8 lg:justify-end">
+              <span>Magical Kenya</span>
+              <span>Kenya Wildlife Service</span>
+              <span>Ministry of Tourism</span>
+            </div>
+          </div>
         </div>
       </div>
     </footer>

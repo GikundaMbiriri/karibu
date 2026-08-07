@@ -16,6 +16,9 @@ import WordCloud from "@/components/WordCloud";
 import AlternatingStrips from "@/components/AlternatingStrips";
 import WhatsOn from "@/components/WhatsOn";
 import SocialGrid from "@/components/SocialGrid";
+import PlanTripStrips from "@/components/PlanTripStrips";
+import SportsFeature from "@/components/SportsFeature";
+import InstagramFeed from "@/components/InstagramFeed";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -40,6 +43,9 @@ export default function Home() {
         <AlternatingStrips />
         <WhatsOn />
         <SocialGrid />
+        <PlanTripStrips />
+        <SportsFeature />
+        <InstagramFeed />
       </main>
       <Footer />
     </>
