@@ -8,7 +8,7 @@ const categoryLinks = [
   { href: "#seasonal-events", label: "Seasonal Events" },
   { href: "#family-events", label: "Family Events" },
   { href: "#exhibitions", label: "Exhibitions & Expos" },
-  { href: "#submit", label: "Submit Your Event", emphasize: true },
+  { href: "/events/submit", label: "Submit Your Event", emphasize: true },
 ];
 
 export default function EventsHero() {
