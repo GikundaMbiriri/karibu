@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useState } from "react";
 
 const utilityLinks = [
@@ -18,7 +19,7 @@ const utilityLinks = [
 const navLinks = [
   { href: "#experiences", label: "Things to Do" },
   { href: "/events", label: "Events" },
-  { href: "#", label: "Food & Drink" },
+  { href: "/food-drink", label: "Food & Drink" },
   { href: "#destinations", label: "Explore" },
   { href: "#", label: "Nightlife" },
   { href: "#", label: "Sports" },
@@ -28,8 +29,15 @@ const navLinks = [
   { href: "#destinations", label: "Destinations" },
 ];
 
+function isActive(href: string, pathname: string) {
+  if (href.startsWith("#")) return false;
+  if (href === "/") return pathname === "/";
+  return pathname === href || pathname.startsWith(`${href}/`);
+}
+
 export default function Header() {
   const [open, setOpen] = useState(false);
+  const pathname = usePathname();
 
   return (
     <header className="sticky top-0 z-50">
@@ -78,7 +86,11 @@ export default function Header() {
               <Link
                 key={link.label}
                 href={link.href}
-                className="shrink-0 text-[11px] font-bold uppercase tracking-[0.04em] text-magenta transition-opacity hover:opacity-70 2xl:text-xs"
+                className={`shrink-0 text-[11px] font-bold uppercase tracking-[0.04em] transition-opacity hover:opacity-70 2xl:text-xs ${
+                  isActive(link.href, pathname)
+                    ? "text-[#00aee6]"
+                    : "text-magenta"
+                }`}
               >
                 {link.label}
               </Link>
@@ -133,7 +145,11 @@ export default function Header() {
                 <li key={link.label}>
                   <Link
                     href={link.href}
-                    className="block px-2 py-2.5 text-sm font-bold uppercase tracking-wide text-magenta transition-colors hover:bg-magenta/5"
+                    className={`block px-2 py-2.5 text-sm font-bold uppercase tracking-wide transition-colors hover:bg-magenta/5 ${
+                      isActive(link.href, pathname)
+                        ? "text-[#00aee6]"
+                        : "text-magenta"
+                    }`}
                     onClick={() => setOpen(false)}
                   >
                     {link.label}

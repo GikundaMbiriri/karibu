@@ -4,7 +4,7 @@ import Link from "next/link";
 const exploreLinks = [
   { href: "#", label: "Things to Do" },
   { href: "/events", label: "Events" },
-  { href: "#", label: "Food & Drink" },
+  { href: "/food-drink", label: "Food & Drink" },
   { href: "#", label: "Explore" },
   { href: "#", label: "Nightlife" },
   { href: "#", label: "Sports" },
