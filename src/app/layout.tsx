@@ -12,6 +12,9 @@ export const metadata: Metadata = {
   title: "Karibu — Discover Kenya",
   description:
     "Welcome to Karibu. Explore Kenya's destinations, culture, dining, and experiences.",
+  icons: {
+    icon: "/logos/coloured.svg",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
