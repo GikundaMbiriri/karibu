@@ -29,7 +29,7 @@ export default function FoodDrinkMoreToExplore() {
           <ExploreTile
             image="/food_images/4P1A6811.webp"
             title="Things to Do"
-            overlay="cyan"
+            overlay="none"
             href="#"
             body="Welcome to Kenya! If you're looking for free activities with the kids, or a fun night out on the town, Kenya has so many things to do for your next adventure."
             cta="Read More"
@@ -47,7 +47,7 @@ export default function FoodDrinkMoreToExplore() {
           <ExploreTile
             image="/food_images/The-Hide-03-540x480.webp"
             title="Hotels"
-            overlay="cyan-heavy"
+            overlay="none"
             href="#"
             body="From budget to luxury and everything in between, with more than 250,000 hotel rooms you'll have no trouble finding the perfect place to get pampered."
             cta="Read More"
@@ -84,33 +84,32 @@ function ExploreTile({
 }: {
   image: string;
   title: string;
-  overlay: "none" | "dark" | "cyan" | "cyan-heavy";
+  overlay: "none" | "dark";
   href: string;
   body?: string;
   cta?: string;
   className?: string;
 }) {
-  const overlayClass =
-    overlay === "cyan"
-      ? "bg-[#0d90ae]/85"
-      : overlay === "cyan-heavy"
-        ? "bg-[#0383a3]/90"
-        : overlay === "dark"
-          ? "bg-black/50"
-          : "bg-black/20";
-
+  const overlayClass = overlay === "dark" ? "bg-black/50" : "bg-black/20";
   const longTitle = title.length > 40;
 
   return (
-    <article className={`relative overflow-hidden ${className ?? ""}`}>
+    <Link
+      href={href}
+      className={`group relative block overflow-hidden ${className ?? ""}`}
+    >
       <Image
         src={image}
         alt=""
         fill
-        className="object-cover"
+        className="object-cover scale-110 transition-transform duration-500 group-hover:scale-100"
         sizes="(max-width: 640px) 100vw, 62vw"
       />
       <div className={`absolute inset-0 ${overlayClass}`} aria-hidden />
+      <div
+        className="absolute inset-0 bg-[#00aee6]/0 transition-colors duration-300 group-hover:bg-[#00aee6]/55"
+        aria-hidden
+      />
       <div className="absolute inset-0 flex flex-col items-center justify-center px-5 text-center sm:px-7 lg:px-9">
         <h3
           className={`font-extrabold uppercase leading-tight tracking-wide text-white ${
@@ -129,20 +128,15 @@ function ExploreTile({
               {body}
             </p>
             {cta ? (
-              <Link
-                href={href}
-                className="mt-4 inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-widest text-white transition-opacity hover:opacity-80 sm:mt-5 sm:text-xs"
-              >
+              <span className="mt-4 inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-widest text-white sm:mt-5 sm:text-xs">
                 {cta}
                 <span aria-hidden>▸</span>
-              </Link>
+              </span>
             ) : null}
           </>
-        ) : (
-          <Link href={href} className="absolute inset-0" aria-label={title} />
-        )}
+        ) : null}
       </div>
-    </article>
+    </Link>
   );
 }
 
