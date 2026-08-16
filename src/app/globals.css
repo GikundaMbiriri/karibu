@@ -30,8 +30,8 @@
   --color-gallery-heading: var(--karibu-gallery-heading);
   --color-ink: var(--karibu-ink);
   --color-muted: var(--karibu-muted);
-  --font-sans: var(--font-montserrat);
-  --font-display: var(--font-montserrat);
+  --font-sans: var(--font-pluto-sans);
+  --font-display: var(--font-pluto-sans);
 }
 
 html {
@@ -41,7 +41,7 @@ html {
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-montserrat), system-ui, sans-serif;
+  font-family: var(--font-pluto-sans), system-ui, sans-serif;
 }
 
 ::selection {

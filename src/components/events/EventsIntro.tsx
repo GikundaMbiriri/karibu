@@ -1,12 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Cormorant_Garamond } from "next/font/google";
-
-const sponsorFont = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  style: ["italic"],
-});
 
 const events = [
   {
@@ -91,7 +84,7 @@ export default function EventsIntro() {
                 />
               </div>
               <p
-                className={`${sponsorFont.className} mb-2.5 text-[13px] italic leading-snug text-ink sm:text-sm`}
+                className="mb-2.5 text-[13px] italic leading-snug text-ink sm:text-sm"
               >
                 {item.sponsor}
               </p>

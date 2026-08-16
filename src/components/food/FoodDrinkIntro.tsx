@@ -1,12 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Cormorant_Garamond } from "next/font/google";
-
-const sponsorFont = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  style: ["italic"],
-});
 
 const spots = [
   {
@@ -122,7 +115,7 @@ export default function FoodDrinkIntro() {
                 />
               </div>
               <p
-                className={`${sponsorFont.className} mb-2 text-[13px] italic leading-snug text-[#00aee6] sm:text-sm`}
+                className="mb-2 text-[13px] italic leading-snug text-[#00aee6] sm:text-sm"
               >
                 Sponsored by Glovo
               </p>
