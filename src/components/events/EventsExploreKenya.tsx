@@ -66,7 +66,7 @@ export default function EventsExploreKenya() {
                       {tile.body}
                     </p>
                     <Link
-                      href="#"
+                      href="/things-to-do"
                       className="mt-5 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-white transition-opacity hover:opacity-80 sm:mt-6 sm:text-sm"
                     >
                       {tile.cta}

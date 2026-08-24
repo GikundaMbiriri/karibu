@@ -30,7 +30,7 @@ export default function FoodDrinkMoreToExplore() {
             image="/food_images/4P1A6811.webp"
             title="Things to Do"
             overlay="none"
-            href="#"
+            href="/things-to-do"
             body="Welcome to Kenya! If you're looking for free activities with the kids, or a fun night out on the town, Kenya has so many things to do for your next adventure."
             cta="Read More"
             className="min-h-[200px] sm:col-start-1 sm:row-start-2 sm:min-h-[210px] lg:min-h-[230px]"

@@ -17,7 +17,7 @@ const utilityLinks = [
 ];
 
 const navLinks = [
-  { href: "#experiences", label: "Things to Do" },
+  { href: "/things-to-do", label: "Things to Do" },
   { href: "/events", label: "Events" },
   { href: "/food-drink", label: "Food & Drink" },
   { href: "#destinations", label: "Explore" },

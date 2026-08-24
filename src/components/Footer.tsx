@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 const exploreLinks = [
-  { href: "#", label: "Things to Do" },
+  { href: "/things-to-do", label: "Things to Do" },
   { href: "/events", label: "Events" },
   { href: "/food-drink", label: "Food & Drink" },
   { href: "#", label: "Explore" },
