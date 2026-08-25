@@ -3,14 +3,14 @@ import Link from "next/link";
 
 const destinations = [
   {
-    image: "/food_images/Beach Photo.jpg",
+    image: "/things_to_do/22.jpg",
     label: "Kenya World",
     title: "Kenya 10 Best Top Destinations",
     cta: "Top 10 Kenya Destinations",
     span: "lg:col-span-7",
   },
   {
-    image: "/G2.jpg",
+    image: "/things_to_do/23.jpg",
     label: "The Leading Destinations",
     title: "Explore Kenya's Destinations",
     cta: "Explore",

@@ -3,7 +3,7 @@ import MediaTextBand from "@/components/MediaTextBand";
 export default function ThingsToDoTop30() {
   return (
     <MediaTextBand
-      image="/tourist_with_green_car.jpg"
+      image="/things_to_do/25.jpg"
       textSide="right"
       panelClassName="bg-[#ad52ac]/75"
       title="Top 30 Things to Do in Kenya"

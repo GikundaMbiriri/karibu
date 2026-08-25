@@ -3,27 +3,27 @@ import Link from "next/link";
 
 const spots = [
   {
-    image: "/food_images/Beach Photo.jpg",
+    image: "/things_to_do/1.jpg",
     title: "Pedal Tour Experience in Diani",
   },
   {
-    image: "/tourist_with_green_car.jpg",
+    image: "/things_to_do/2.jpg",
     title: "Tour the Home of the Big Five",
   },
   {
-    image: "/K12.jpg",
+    image: "/things_to_do/3.jpg",
     title: "Nairobi's First Shopping Center",
   },
   {
-    image: "/food_images/Meso-Maya-Overhead-shot-of-spread-1T8A2933-2.jpeg",
+    image: "/things_to_do/4.jpg",
     title: "10 Must-Try Meals at the Market",
   },
   {
-    image: "/events_images/PALS-Showtime-at-Galleria-Dallas.avif",
+    image: "/things_to_do/5.jpg",
     title: "Experience an Epic Tournament",
   },
   {
-    image: "/events_images/6471914356734139084.jpeg",
+    image: "/things_to_do/6.jpg",
     title: "Downtown's Dining & Culture Hotspot",
   },
 ];

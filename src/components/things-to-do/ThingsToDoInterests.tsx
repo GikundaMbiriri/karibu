@@ -9,18 +9,17 @@ const tabs = [
     label: "Attractions",
     tiles: [
       {
-        image: "/food_images/Beach Photo.jpg",
+        image: "/things_to_do/7.jpg",
         title: "Attractions",
         body: "The many world-class attractions of Kenya are just what you expect: magical, immersive, and breathtaking! From bucket-list safaris to vibrant city culture, there is so much to see—you'll need these guides to help you pick the perfect adventure.",
       },
       {
-        image:
-          "/events_images/Dallas-Farmers-Market-Children-Painting-PhotoCredit_DallasFarmersMarket6.avif",
+        image: "/things_to_do/8.jpg",
         title: "Family Fun",
         body: "Ready for a family trip to Kenya? From wildlife encounters to unique cultural experiences, there's something for every member of the family. Grab the camera and make your way to your next unforgettable safari or coastal getaway.",
       },
       {
-        image: "/events_images/House-of-Blues-House-of-Blues.jpeg",
+        image: "/things_to_do/9.jpg",
         title: "Night Life",
         body: "Where will the night take us? Nah, where will we take the night? Wherever the night takes you, Nairobi's legendary nightlife will put some serious rhythm in your step!",
       },
@@ -31,18 +30,17 @@ const tabs = [
     label: "Arts & Culture",
     tiles: [
       {
-        image: "/events_images/Spark-landscape.avif",
+        image: "/things_to_do/10.jpg",
         title: "Museums & Galleries",
         body: "Kenya's galleries, studios, and museums tell the story of the country in colour and craft. Wander the collections, meet the makers, and leave with a new favourite artist.",
       },
       {
-        image: "/food_images/Emily-Loving_Lucia.avif",
+        image: "/things_to_do/11.jpg",
         title: "Heritage & Craft",
         body: "From traditional beadwork to contemporary design, Kenya's cultural makers keep heritage alive. Follow the studios, markets, and workshops that shape the scene.",
       },
       {
-        image:
-          "/events_images/24079-Jon_Batiste_3_-_photo_by_Jay_Simon-1-1200x800-5b2df79.avif",
+        image: "/things_to_do/12.jpg",
         title: "Live Performance",
         body: "Catch the next set, recitation, or stage night. Kenya's performance calendar runs from intimate rooms to festival fields—always with a soundtrack worth staying out for.",
       },
@@ -53,17 +51,17 @@ const tabs = [
     label: "Outdoor & Sports",
     tiles: [
       {
-        image: "/tourist_with_green_car.jpg",
+        image: "/things_to_do/13.jpg",
         title: "Safaris & Trails",
         body: "Open skies, big game, and walking trails that reset the week. Kenya's parks and reserves are the outdoor chapter everyone comes for—and keeps coming back to.",
       },
       {
-        image: "/G1.jpg",
+        image: "/things_to_do/14.jpg",
         title: "Coast & Water",
         body: "Reef, dhow, and shoreline days along the Indian Ocean. Pack light, follow the tide, and let the coast set the pace.",
       },
       {
-        image: "/events_images/2048.avif",
+        image: "/things_to_do/15.jpg",
         title: "Match Day Energy",
         body: "From stadium nights to pickup games in the park, Kenya plays hard. Find the fixture, join the crowd, and feel the city move with the score.",
       },
@@ -74,17 +72,17 @@ const tabs = [
     label: "More to Explore",
     tiles: [
       {
-        image: "/food_images/Picnic-with-Giraffes-2.webp",
+        image: "/things_to_do/16.jpg",
         title: "Unique Experiences",
         body: "Picnic with giraffes, chase a sunset dhow, or book the table nobody tells you about. Kenya's extras are often the stories you tell first.",
       },
       {
-        image: "/food_images/The-Hide-03-540x480.webp",
+        image: "/things_to_do/17.jpg",
         title: "Stay a While",
         body: "From bush camps to city rooftops, the right stay frames the trip. Browse lodges, hideaways, and neighbourhood hotels that match your pace.",
       },
       {
-        image: "/K11.jpg",
+        image: "/things_to_do/18.jpg",
         title: "Plan Your Trip",
         body: "Build the days around what you love—wildlife, food, music, or a little of everything. Start here and we'll help you map the rest.",
       },

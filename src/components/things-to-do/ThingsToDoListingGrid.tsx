@@ -5,70 +5,22 @@ import Link from "next/link";
 import { useState } from "react";
 
 const activities = [
-  {
-    image: "/events_images/BzutgnAIaY-1786064981.jpg",
-    name: "Nairobi National Park",
-  },
-  {
-    image: "/events_images/CXESPxKQOT-1776859829.jpg",
-    name: "Giraffe Centre",
-  },
-  {
-    image: "/events_images/House-of-Blues-House-of-Blues.jpeg",
-    name: "Carnivore Gardens",
-  },
-  {
-    image: "/events_images/2048.avif",
-    name: "Uhuru Gardens",
-  },
-  {
-    image: "/G1.jpg",
-    name: "Karen Blixen Museum",
-  },
-  {
-    image: "/G2.jpg",
-    name: "Bomas of Kenya",
-  },
-  {
-    image: "/G3.jpg",
-    name: "Nairobi Railway Museum",
-  },
-  {
-    image: "/G4.jpg",
-    name: "Two Rivers Mall",
-  },
-  {
-    image: "/events_images/Spark-landscape.avif",
-    name: "Ngong Hills Hike",
-  },
-  {
-    image: "/events_images/Dallas-Farmers-Market-Children-Painting-PhotoCredit_DallasFarmersMarket6.avif",
-    name: "Maasai Market",
-  },
-  {
-    image: "/K15.jpg",
-    name: "Sarova Stanley",
-  },
-  {
-    image: "/K16.jpg",
-    name: "Ngong Racecourse",
-  },
-  {
-    image: "/events_images/Poetry-Smash.avif",
-    name: "GoDown Arts Centre",
-  },
-  {
-    image: "/events_images/Klyde-Warren-Park-Socially-Distant-Movie-in-the-Park-DolphinTale.avif",
-    name: "Karura Forest",
-  },
-  {
-    image: "/K22.jpg",
-    name: "Hell's Gate Day Trip",
-  },
-  {
-    image: "/K33.jpg",
-    name: "Nairobi CityPass",
-  },
+  { image: "/things_to_do/7.jpg", name: "Nairobi National Park" },
+  { image: "/things_to_do/8.jpg", name: "Giraffe Centre" },
+  { image: "/things_to_do/9.jpg", name: "Carnivore Gardens" },
+  { image: "/things_to_do/10.jpg", name: "Uhuru Gardens" },
+  { image: "/things_to_do/11.jpg", name: "Karen Blixen Museum" },
+  { image: "/things_to_do/12.jpg", name: "Bomas of Kenya" },
+  { image: "/things_to_do/13.jpg", name: "Nairobi Railway Museum" },
+  { image: "/things_to_do/14.jpg", name: "Two Rivers Mall" },
+  { image: "/things_to_do/15.jpg", name: "Ngong Hills Hike" },
+  { image: "/things_to_do/16.jpg", name: "Maasai Market" },
+  { image: "/things_to_do/17.jpg", name: "Sarova Stanley" },
+  { image: "/things_to_do/18.jpg", name: "Ngong Racecourse" },
+  { image: "/things_to_do/19.jpg", name: "GoDown Arts Centre" },
+  { image: "/things_to_do/20.jpg", name: "Karura Forest" },
+  { image: "/things_to_do/21.jpg", name: "Hell's Gate Day Trip" },
+  { image: "/things_to_do/22.jpg", name: "Nairobi CityPass" },
 ];
 
 const categories = [

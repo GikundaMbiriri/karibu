@@ -3,27 +3,27 @@ import Link from "next/link";
 
 const spots = [
   {
-    image: "/food_images/YO_Ranch_Steakhouse-10.avif",
+    image: "/things_to_do/0.jpg",
     title: "Contemporary African Art / Nairobi National Aquarium",
     body: "If you're heading to the Nairobi National Aquarium, you're in the right place. Keep reading for details about your upcoming visit and...",
   },
   {
-    image: "/food_images/Crown-Block-CB-Texas-Style-Hot-Seafood.jpeg",
+    image: "/things_to_do/1.jpg",
     title: "KICC (Kenyatta International Convention Centre)",
     body: "When you think of the iconic landmarks that make our beautiful cityscape, there's only one that stands out as the de facto...",
   },
   {
-    image: "/food_images/Meso-Maya-Overhead-shot-of-spread-1T8A2933-2.jpeg",
+    image: "/things_to_do/2.jpg",
     title: "Nairobi National Museum",
     body: "The first premier arts and heritage organization in the capital, the Nairobi National Museum is distinguished by its innovative exhibitions and global...",
   },
   {
-    image: "/food_images/terry-blacks-bbq-deep-ellum-1T8A0900.jpeg",
+    image: "/things_to_do/3.jpg",
     title: "Perrot National Monument & Snake Park",
     body: "Known for its stunning natural features and eco-friendly conservation designs, the Snake Park and Botanical Gardens is a...",
   },
   {
-    image: "/food_images/8265608279395076280.jpeg",
+    image: "/things_to_do/4.jpg",
     title: "Contemporary Art Centre",
     body: "Free and open to the public, the Nairobi Contemporary Art Centre celebrates the diverse arts...",
   },

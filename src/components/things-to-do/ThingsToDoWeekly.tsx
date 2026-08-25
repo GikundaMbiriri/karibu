@@ -3,7 +3,7 @@ import MediaTextBand from "@/components/MediaTextBand";
 export default function ThingsToDoWeekly() {
   return (
     <MediaTextBand
-      image="/food_images/Emily-Loving_Lucia.avif"
+      image="/things_to_do/24.jpg"
       textSide="left"
       panelClassName="bg-[#2d85a8]/75"
       title="Things to Do in Kenya — August 10–16"

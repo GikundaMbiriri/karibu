@@ -9,14 +9,14 @@ const chevronClip = "polygon(0% 0%, 72% 0%, 100% 50%, 72% 100%, 0% 100%)";
 
 const slides = [
   {
-    image: "/food_images/YO_Ranch_Steakhouse-10.avif",
+    image: "/things_to_do/5.jpg",
     title: "15 Best Culinary Joints in Nairobi",
     body: "15 spots to get world-class cuisine! Nairobi is known for its take on barbecue. From the smoky meats to the savory sides, these Kenyan barbecue joints will satisfy your cravings.",
     cta: "Fine Dining Guide Kenya",
     href: "/food-drink",
   },
   {
-    image: "/K23.avif",
+    image: "/things_to_do/6.jpg",
     title: "Celebrate Kenya's Culinary Awardees",
     body: "The MICHELIN Guide, renowned worldwide for its rigorous and highly coveted ratings, is a hallmark of culinary excellence,",
     cta: "Fine Dining Guide Kenya",

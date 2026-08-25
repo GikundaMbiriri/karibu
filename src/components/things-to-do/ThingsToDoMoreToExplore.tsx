@@ -3,28 +3,28 @@ import Link from "next/link";
 
 const tiles = [
   {
-    image: "/events_images/House-of-Blues-House-of-Blues.jpeg",
+    image: "/things_to_do/23.jpg",
     title: "Events",
     body: "Thanks to our partners across the country, our calendar includes everything happening in town now and in the coming months!",
     href: "/events",
     overlay: "cyan",
   },
   {
-    image: "/food_images/Outdoor-Terrace-Dining-scaled-540x480.webp",
+    image: "/things_to_do/24.jpg",
     title: "Food & Drink",
     body: "Kenya is a vibrant blend of international cultures mixed with the rich, authentic flavors of East Africa, and it shows in the amazing variety of dining options spread throughout our cities.",
     href: "/food-drink",
     overlay: "dark",
   },
   {
-    image: "/food_images/Beach Photo.jpg",
+    image: "/things_to_do/25.jpg",
     title: "Hotels & Lodges",
     body: "From budget camps to boutique hotels and luxurious safari lodges, with world-class hospitality options, you'll have no trouble finding the perfect place to get pampered.",
     href: "#",
     overlay: "dark",
   },
   {
-    image: "/events_images/2048.avif",
+    image: "/things_to_do/26.jpg",
     title: "Plan Your Trip",
     body: "In Kenya, we welcome you with warmth, unmatched natural beauty, and a true spirit of adventure. Why? Because Magical Kenya stays with you forever.",
     href: "#",

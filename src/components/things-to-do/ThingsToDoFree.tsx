@@ -3,7 +3,7 @@ import MediaTextBand from "@/components/MediaTextBand";
 export default function ThingsToDoFree() {
   return (
     <MediaTextBand
-      image="/G1.jpg"
+      image="/things_to_do/27.jpg"
       textSide="right"
       panelClassName="bg-[#c86c43]/75"
       title="Free Things to Do in Kenya"

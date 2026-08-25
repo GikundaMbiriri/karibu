@@ -8,7 +8,7 @@ export default function ThingsToDoFunHappens() {
         <div className="grid grid-cols-1 gap-2.5 sm:gap-3 lg:grid-cols-12 lg:gap-3">
           <article className="relative min-h-[380px] overflow-hidden sm:min-h-[440px] lg:col-span-7 lg:min-h-[560px]">
             <Image
-              src="/events_images/blankets-wine-festival-celebrates-16-years-with-uk-debut-default.jpeg"
+              src="/things_to_do/19.jpg"
               alt=""
               fill
               className="object-cover"
@@ -32,7 +32,7 @@ export default function ThingsToDoFunHappens() {
           <div className="flex flex-col gap-2.5 sm:gap-3 lg:col-span-5">
             <article className="relative min-h-[200px] flex-1 overflow-hidden sm:min-h-[230px] lg:min-h-0">
               <Image
-                src="/events_images/6471914356734139084.jpeg"
+                src="/things_to_do/20.jpg"
                 alt=""
                 fill
                 className="object-cover"
@@ -55,7 +55,7 @@ export default function ThingsToDoFunHappens() {
 
             <article className="relative min-h-[200px] flex-1 overflow-hidden sm:min-h-[230px] lg:min-h-0">
               <Image
-                src="/food_images/The-Deck-and-egg-bar-interior-1-2024-TC-1-540x480.webp"
+                src="/things_to_do/21.jpg"
                 alt=""
                 fill
                 className="object-cover"

@@ -17,7 +17,7 @@ export default function ThingsToDoHero() {
     <section className="relative w-full">
       <div className="relative h-[70vh] min-h-[500px] w-full overflow-hidden sm:h-[78vh] sm:min-h-[560px] lg:h-[82vh] lg:min-h-[620px]">
         <Image
-          src="/events_images/blankets-wine-festival-celebrates-16-years-with-uk-debut-default.jpeg"
+          src="/things_to_do/0.jpg"
           alt=""
           fill
           priority
