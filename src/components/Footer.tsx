@@ -5,7 +5,7 @@ const exploreLinks = [
   { href: "/things-to-do", label: "Things to Do" },
   { href: "/events", label: "Events" },
   { href: "/food-drink", label: "Food & Drink" },
-  { href: "#", label: "Explore" },
+  { href: "/explore", label: "Explore" },
   { href: "#", label: "Nightlife" },
   { href: "#", label: "Sports" },
   { href: "#", label: "Plan" },
