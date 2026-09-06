@@ -22,6 +22,8 @@ const tiles = [
   },
   {
     image: "/explore_images/Nightlife1.jpg",
+    title: "Nightlife",
+    body: "Where will the night take us? Nah, where will we take the night? Wherever the night takes you, Nairobi will put some spontaneity in your step.",
     href: "/nightlife",
   },
 ] as const;
