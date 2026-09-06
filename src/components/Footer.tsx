@@ -1,14 +1,23 @@
 import Image from "next/image";
 import Link from "next/link";
+import type { IconType } from "react-icons";
+import {
+  FaFacebookF,
+  FaInstagram,
+  FaPinterestP,
+  FaTiktok,
+  FaYoutube,
+} from "react-icons/fa";
+import { FaThreads, FaXTwitter } from "react-icons/fa6";
 
 const exploreLinks = [
   { href: "/things-to-do", label: "Things to Do" },
   { href: "/events", label: "Events" },
   { href: "/food-drink", label: "Food & Drink" },
   { href: "/explore", label: "Explore" },
-  { href: "#", label: "Nightlife" },
+  { href: "/nightlife", label: "Nightlife" },
   { href: "#", label: "Sports" },
-  { href: "#", label: "Plan" },
+  { href: "/plan", label: "Plan" },
   { href: "#", label: "Meet" },
   { href: "#", label: "Hotel Offers" },
 ];
@@ -25,14 +34,14 @@ const companyLinks = [
   "Contact Us",
 ];
 
-const socials = [
-  "Facebook",
-  "X",
-  "Instagram",
-  "YouTube",
-  "Pinterest",
-  "TikTok",
-  "Threads",
+const socials: { label: string; href: string; Icon: IconType }[] = [
+  { label: "Facebook", href: "#", Icon: FaFacebookF },
+  { label: "X", href: "#", Icon: FaXTwitter },
+  { label: "Instagram", href: "#", Icon: FaInstagram },
+  { label: "YouTube", href: "#", Icon: FaYoutube },
+  { label: "Pinterest", href: "#", Icon: FaPinterestP },
+  { label: "TikTok", href: "#", Icon: FaTiktok },
+  { label: "Threads", href: "#", Icon: FaThreads },
 ];
 
 export default function Footer() {
@@ -78,26 +87,14 @@ export default function Footer() {
             />
           </Link>
           <div className="mt-5 flex flex-wrap gap-0 overflow-hidden rounded-sm bg-[#00aee6]">
-            {socials.map((name) => (
+            {socials.map(({ label, href, Icon }) => (
               <Link
-                key={name}
-                href="#"
-                aria-label={name}
-                className="flex h-9 w-9 items-center justify-center text-[10px] font-bold text-white transition-colors hover:bg-[#0099cc]"
+                key={label}
+                href={href}
+                aria-label={label}
+                className="flex h-9 w-9 items-center justify-center text-white transition-colors hover:bg-[#0099cc]"
               >
-                {name === "Facebook"
-                  ? "f"
-                  : name === "X"
-                    ? "𝕏"
-                    : name === "Instagram"
-                      ? "ig"
-                      : name === "YouTube"
-                        ? "yt"
-                        : name === "Pinterest"
-                          ? "p"
-                          : name === "TikTok"
-                            ? "tk"
-                            : "th"}
+                <Icon className="h-3.5 w-3.5" aria-hidden />
               </Link>
             ))}
           </div>
@@ -144,9 +141,12 @@ export default function Footer() {
 
       {/* Bottom legal + sponsors */}
       <div className="border-t border-white/15">
-        <div className="mx-auto flex max-w-[1400px] flex-col gap-8 px-4 py-8 sm:px-6 lg:flex-row lg:items-end lg:justify-between lg:px-8">
-          <div className="text-xs text-white/90 sm:text-sm">
-            <p>© 2026 Karibu™ Online. All Rights Reserved</p>
+        <div className="mx-auto flex max-w-[1400px] flex-col gap-8 px-4 py-8 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:gap-10 lg:px-8 lg:py-10">
+          <div className="shrink-0 text-xs text-white sm:text-sm">
+            <p>
+              © 2026 <span className="font-bold">Karibu</span>™ Online. All
+              Rights Reserved.
+            </p>
             <p className="mt-1">
               <Link href="#" className="hover:opacity-70">
                 Privacy Policy
@@ -158,14 +158,46 @@ export default function Footer() {
             </p>
           </div>
 
-          <div className="lg:text-right">
-            <p className="mb-3 text-xs text-white/80">
+          <div className="min-w-0 flex-1 lg:max-w-[720px]">
+            <p className="mb-4 text-center text-xs text-white sm:text-sm">
               Thank you to our corporate sponsors
             </p>
-            <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-bold uppercase tracking-wide text-white sm:gap-x-8 lg:justify-end">
-              <span>Magical Kenya</span>
-              <span>Kenya Wildlife Service</span>
-              <span>Ministry of Tourism</span>
+            <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-4 sm:gap-x-5 lg:gap-x-6">
+              <Image
+                src="/logos/Magical Kenya Logo-White.png"
+                alt="Magical Kenya and Kenya Tourism Board"
+                width={200}
+                height={56}
+                className="h-10 w-auto object-contain sm:h-12"
+              />
+              <Image
+                src="/logos/Ministry of Tourism.jpg"
+                alt="Ministry of Tourism and Wildlife"
+                width={200}
+                height={48}
+                className="h-9 w-auto object-contain sm:h-10"
+              />
+              <Image
+                src="/logos/Ministry of Sports.jpg"
+                alt="Ministry of Youth Affairs, Creative Economy and Sports"
+                width={220}
+                height={48}
+                className="h-9 w-auto object-contain sm:h-10"
+              />
+              <Image
+                src="/logos/Confederation_of_African_Football_logo.svg.png"
+                alt="Confederation of African Football"
+                width={56}
+                height={56}
+                className="h-10 w-auto object-contain sm:h-12"
+              />
+              <Image
+                src="/logos/cropped-FKF-Logo.png"
+                alt="Football Kenya Federation"
+                width={56}
+                height={56}
+                className="h-10 w-auto object-contain sm:h-12"
+              />
             </div>
           </div>
         </div>
