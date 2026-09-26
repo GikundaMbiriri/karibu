@@ -19,7 +19,7 @@ const exploreLinks = [
   { href: "#", label: "Sports" },
   { href: "/plan", label: "Plan" },
   { href: "#", label: "Meet" },
-  { href: "#", label: "Hotel Offers" },
+  { href: "/hotel-offers", label: "Hotel Offers" },
 ];
 
 const companyLinks = [

@@ -8,7 +8,7 @@ import { useState } from "react";
 const utilityLinks = [
   { href: "#", label: "AFCON 2027™" },
   { href: "#", label: "Meeting Incentives" },
-  { href: "#", label: "Store" },
+  { href: "/store", label: "Store" },
   { href: "#", label: "Blog" },
   { href: "#", label: "Travel Trade" },
   { href: "#", label: "Press" },
@@ -25,7 +25,7 @@ const navLinks = [
   { href: "#", label: "Sports" },
   { href: "/plan", label: "Plan" },
   { href: "#", label: "Meet" },
-  { href: "#", label: "Hotel Offers" },
+  { href: "/hotel-offers", label: "Hotel Offers" },
   { href: "#destinations", label: "Destinations" },
 ];
 
