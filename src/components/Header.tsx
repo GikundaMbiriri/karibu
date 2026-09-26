@@ -24,7 +24,7 @@ const navLinks = [
   { href: "/nightlife", label: "Nightlife" },
   { href: "#", label: "Sports" },
   { href: "/plan", label: "Plan" },
-  { href: "#", label: "Meet" },
+  { href: "/meet", label: "Meet" },
   { href: "/hotel-offers", label: "Hotel Offers" },
   { href: "#destinations", label: "Destinations" },
 ];

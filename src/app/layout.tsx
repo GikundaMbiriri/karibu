@@ -100,7 +100,7 @@ const plutoSans = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Karibu — Discover Kenya",
+  title: "Karibu - AFCON Visitor's Guide",
   description:
     "Welcome to Karibu. Explore Kenya's destinations, culture, dining, and experiences.",
   icons: {
