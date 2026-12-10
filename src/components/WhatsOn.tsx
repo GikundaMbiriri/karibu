@@ -6,21 +6,25 @@ const cards = [
     title: "Neighborhoods",
     body: "With 20+ neighborhoods of cultural cravings, the only wrong choice is to hold yourself back.",
     cta: "Discover Where the Locals Hang",
+    image: "/explore_images/Highland-Park-Village-Night.avif",
   },
   {
     title: "Cultural Experiences",
     body: "In Kenya habari is more than a word, it's a feeling of belonging that runs through every inch of the country. You'll feel it while...",
     cta: "Diverse Kenya",
+    image: "/G6.jpg",
   },
   {
     title: "Night Life",
     body: "Where will the night take us? Nah, where will we take the night? Wherever the night takes you, Kenya will put some spontaneous in your...",
     cta: "Find Your Scene",
+    image: "/explore_images/Nightlife1.jpg",
   },
   {
     title: "Sustainability",
     body: "Here's a few ways you can experience sustainable travel in Kenya.",
     cta: "A Sustainable Travel Experience",
+    image: "/tourist_with_green_car.jpg",
   },
 ];
 
@@ -51,7 +55,7 @@ export default function WhatsOn() {
             <article key={card.title} className="flex flex-col">
               <div className="relative -mt-6 mb-3 aspect-[16/10] overflow-hidden sm:-mt-8">
                 <Image
-                  src="/K14.jpg"
+                  src={card.image}
                   alt=""
                   fill
                   className="object-cover"

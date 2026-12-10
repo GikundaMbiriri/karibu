@@ -6,16 +6,19 @@ const galleries = [
     title: "Circle Art Gallery",
     body: "Experience art like never before at Circle Art Gallery Lavington. We craft immersive, experiential exhibitions that fuse high-end lifestyle with boundary-pushing art, showcasing the work of global...",
     cta: "Push the Boundaries of Art",
+    image: "/plan_images/Dallas-Museum-of-Art-Gallery-Exhibit.jpg",
   },
   {
     title: "Ardhi Gallery",
     body: "Bridging the physical and digital art worlds, Ardhi Gallery Nairobi serves as a global contemporary art platform. It acts as an exclusive gateway for private collectors looking to discover and invest in a curated...",
     cta: "Representing What Matters",
+    image: "/explore_images/Art-Park-Trinity-Groves-Outdoor-Space.avif",
   },
   {
     title: "Sanaa Gallery Two Rivers",
     body: "Located within Two Rivers Mall, Sanaa Gallery Nairobi is a premier commercial retail art space dedicated to authentic and accessible African painting. The gallery curates an inspiring selection of works by both...",
     cta: "Immerse Yourself",
+    image: "/explore_images/Fair-Park-Tenor-Statue-Esplanade.avif",
   },
 ];
 
@@ -32,7 +35,7 @@ export default function WordCloud() {
             <article key={gallery.title} className="mx-auto flex w-full max-w-[300px] flex-col sm:mx-0 sm:max-w-none">
               <div className="relative mb-4 aspect-[16/10] overflow-hidden">
                 <Image
-                  src="/K22.jpg"
+                  src={gallery.image}
                   alt=""
                   fill
                   className="object-cover"

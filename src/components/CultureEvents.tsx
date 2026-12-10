@@ -5,22 +5,27 @@ const cards = [
   {
     title: "Best Rooftop Bars in Nairobi",
     body: "Skyline views, signature pours, and nights that stretch past midnight — find your perch above the city.",
+    image: "/food_images/Horizon-Rooftop-_-Restaurant-Bar-___4030___-1-540x480.webp",
   },
   {
     title: "Where to Dance Till Dawn",
     body: "From intimate clubs to open-air stages, Kenya's nightlife keeps the energy high long after dark.",
+    image: "/explore_images/Nightlife2.jpg",
   },
   {
     title: "Bold Looks, Bolder Nights",
     body: "Dress the part and own the room — style tips for nights out across Nairobi and the coast.",
+    image: "/things_to_do/15.jpg",
   },
   {
     title: "Street Food After Dark",
     body: "Late-night bites that hit different — follow the aromas to Kenya's best after-hours tables.",
+    image: "/things_to_do/22.jpg",
   },
   {
     title: "Weekend Escape Playbook",
     body: "Short breaks with big attitude — beaches, lodges, and city stays for your boldest self.",
+    image: "/food_images/Picnic-with-Giraffes-2.webp",
   },
 ];
 
@@ -40,7 +45,7 @@ export default function CultureEvents() {
             <article key={card.title} className="flex flex-col">
               <div className="relative -mt-8 mb-4 aspect-square overflow-hidden sm:-mt-10">
                 <Image
-                  src="/K28.jpg"
+                  src={card.image}
                   alt=""
                   fill
                   className="object-cover"

@@ -1,31 +1,10 @@
+import Link from "next/link";
+
 const rows = [
-  [
-    { label: "Arts", tone: "light" },
-    { label: "Kisumu", tone: "light" },
-    { label: "Nairobi", tone: "bold" },
-    { label: "Diani", tone: "light" },
-    { label: "Kilifi", tone: "bold" },
-    { label: "Nakuru", tone: "light" },
-  ],
-  [
-    { label: "Masai Mara", tone: "bold" },
-    { label: "Mount Kenya", tone: "light" },
-    { label: "Amboseli", tone: "bold" },
-    { label: "Tsavo", tone: "light" },
-  ],
-  [
-    { label: "Kampala", tone: "light" },
-    { label: "Dar Es Salaam", tone: "bold" },
-    { label: "Nanyuki", tone: "light" },
-    { label: "Naivasha", tone: "bold" },
-  ],
-  [
-    { label: "Eldoret", tone: "light" },
-    { label: "Mombasa", tone: "light" },
-    { label: "Lamu", tone: "bold" },
-    { label: "Malindi", tone: "light" },
-    { label: "Watamu", tone: "bold" },
-  ],
+  ["Arts", "Kisumu", "Nairobi", "Diani", "Kilifi", "Nakuru"],
+  ["Masai Mara", "Mount Kenya", "Amboseli", "Tsavo"],
+  ["Kampala", "Dar Es Salaam", "Nanyuki", "Naivasha"],
+  ["Eldoret", "Mombasa", "Lamu", "Malindi", "Watamu"],
 ];
 
 export default function SocialGrid() {
@@ -38,14 +17,13 @@ export default function SocialGrid() {
             className="flex w-[110%] flex-wrap items-baseline justify-center gap-x-3 text-center text-2xl font-extrabold uppercase leading-none tracking-tight sm:w-full sm:gap-x-5 sm:text-4xl lg:gap-x-7 lg:text-5xl xl:text-6xl"
           >
             {row.map((place) => (
-              <span
-                key={place.label}
-                className={
-                  place.tone === "bold" ? "text-sky" : "text-[#9ec9e0]"
-                }
+              <Link
+                key={place}
+                href="#"
+                className="text-[#9ec9e0] transition-colors duration-200 hover:text-sky"
               >
-                {place.label}
-              </span>
+                {place}
+              </Link>
             ))}
           </p>
         ))}
